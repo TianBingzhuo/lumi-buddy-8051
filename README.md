@@ -4,7 +4,13 @@
 [![Platform](https://img.shields.io/badge/platform-8051%20%2F%20STC89C52-lightgrey.svg)](docs/hardware.zh.md)
 [![Display](https://img.shields.io/badge/display-LCD12864%20ST7920-green.svg)](docs/hardware.zh.md)
 
-An LCD12864 temperature-clock interface for an 8051/STC89C52 course board. The project extends the standard character-display exercises into a small graphical status display while staying within the memory limits of a classic 8051.
+**How do you draw a pixel companion with only 16 bytes of line storage?**
+
+A 128 × 64 monochrome image takes 1,024 bytes. Lumi draws one 128-pixel row, sends it to the LCD and reuses the same [16-byte buffer](src/main.c#L85) for the next row. This is the scanline storage alone. The clock, state and other variables have their own memory costs.
+
+[Draw pixels](src/main.c#L219-L253) · [Write the rows](src/main.c#L557) · [Real board](assets/exp08_lumi_buddy_board.jpg) · [中文说明](#中文说明)
+
+This project grew out of LCD exercises on an 8051/STC89C52 course board. The DS1302 provides the clock. The temperature shown in this build is simulated.
 
 ![LUMI.BUDDY interface preview](assets/lumi_exp08_preview.png)
 
@@ -66,6 +72,10 @@ Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 ---
 
 # 中文说明
+
+**这只像素小家伙，画到第二行时，第一行的缓冲区就被借走了。**
+
+128 × 64 单色画面，整屏存下来要 1,024 字节。Lumi 每画完一行，就将 128 个像素送到 LCD，下一行接着用这 [16 字节](src/main.c#L85)。这个数只算行缓冲。[实物照片](assets/exp08_lumi_buddy_board.jpg)和[逐位绘制逻辑](src/main.c#L219-L253)可以对着看。
 
 `LUMI.BUDDY 8051` 是一个运行在 8051/STC89C52 课程板和 LCD12864 上的温度时钟界面。它从课程中的字符显示实验继续扩展，在经典 8051 的内存限制下实现图形状态界面。
 
