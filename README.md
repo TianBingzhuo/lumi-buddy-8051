@@ -65,6 +65,10 @@ The script expects Keil C51 at `C:\Keil_v5\C51\BIN` unless configured otherwise.
 
 The project was inspired by the general idea of a small desktop display that turns software or sensor state into a glanceable physical interface. The implementation, pixel character, renderer, and assets in this repository were created for this course project; no upstream Claude Desktop Buddy code or artwork is included.
 
+## Maintenance and contributions
+
+The maintainer has limited time and uses AI tools for maintenance and occasional refactoring. Bug reports, fixes, tests, documentation and other useful improvements are welcome through issues and pull requests. The maintainer aims to review contributions and prioritize changes that fit the project and are easy to verify. Please identify the board, toolchain and checks performed. Distinguish simulation from measurements on hardware. There is no fixed review or release schedule, and not every pull request can be merged.
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
@@ -82,3 +86,7 @@ Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 当前已验证内容包括 16 字节扫描线渲染、七种像素角色状态、局部刷新、DS1302 时钟和 BCD 校验。温度功能当前使用 `TEMP_RESERVED_MODE=1` 的模拟值；DS18B20 实测链路仍需在硬件修复后重新验证，因此仓库不把模拟温度描述为传感器实测结果。
 
 构建、接线和完整课程报告分别见 [构建说明](docs/build-and-flash.zh.md)、[硬件说明](docs/hardware.zh.md)和[课程报告](docs/final-report.zh.md)。
+
+## 维护与贡献
+
+维护者时间有限，会借助 AI 工具按需维护和重构。欢迎通过 Issue 反馈问题，也欢迎提交修复、测试、文档等改进 PR。维护者会尽量审阅，优先合并符合项目方向、便于验证的改进。请注明开发板、工具链和验证方式，区分模拟结果与实测结果。回复和发布没有固定时间，也无法保证每个 PR 都会合并。
