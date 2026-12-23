@@ -1,5 +1,5 @@
 /*******************************************************************************
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  *
  * Exp08: LUMI.BUDDY temperature clock on LCD12864 (ST7920 graphic mode)
  * Board : Puzhong 51 / STC89C52 compatible board

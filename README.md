@@ -1,6 +1,9 @@
 # LUMI.BUDDY 8051
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+> **许可证变更 · MITNC-1.0**　从本版起，维护者的 8051 源码、构建脚本及指定文档由 Apache-2.0 调整为 MITNC-1.0。本次变更不含HEX 固件、照片和预览图、历史课程报告、厂商及课程资料。 [许可全文](LICENSES/LicenseRef-MITNC-1.0.txt) · [范围清单](LICENSE_SCOPE.md)
+>
+> **Licence change · MITNC-1.0**  This release changes the licence from Apache-2.0 to MITNC-1.0 for the maintainer’s 8051 source, build script and listed documentation. This change excludes compiled HEX, photographs, previews, the original course report and vendor or teaching materials. [Licence](LICENSES/LicenseRef-MITNC-1.0.txt) · [Scope](LICENSE_SCOPE.md)
+
 [![Platform](https://img.shields.io/badge/platform-8051%20%2F%20STC89C52-lightgrey.svg)](docs/hardware.zh.md)
 [![Display](https://img.shields.io/badge/display-LCD12864%20ST7920-green.svg)](docs/hardware.zh.md)
 
@@ -71,7 +74,7 @@ The maintainer has limited time and uses AI tools for maintenance and occasional
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+See [the licence map](LICENSE_SCOPE.md) for the MITNC-1.0 source, archived report and separate firmware terms. See [NOTICE](NOTICE) for attribution.
 
 ---
 
